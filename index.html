@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthony Mezera | Cybersecurity & Tech</title>
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --bg-color: #0a0a0a;
+            --text-color: #e0e0e0;
+            --accent-color: #00ff41; /* Hacker Green */
+            --secondary-accent: #00f3ff; /* Cyber Blue for Web3 */
+            --card-bg: #111;
+            --font-main: 'Courier New', Courier, monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: var(--accent-color); transition: 0.3s; }
+        a:hover { text-shadow: 0 0 10px var(--accent-color); }
+
+        /* --- LAYOUT UTILITIES --- */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            padding: 4rem 0;
+            border-bottom: 1px solid #333;
+        }
+
+        h1, h2, h3 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            font-size: 2rem;
+        }
+
+        /* --- HERO SECTION --- */
+        #hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .glitch-text {
+            font-size: 3rem;
+            color: var(--accent-color);
+            text-shadow: 2px 2px 0px #333;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary-accent);
+            margin-bottom: 2rem;
+        }
+
+        .intro-blurb {
+            max-width: 700px;
+            font-size: 1.1rem;
+            border-left: 1px solid var(--text-color);
+            padding-left: 20px;
+        }
+
+        /* --- GRID LAYOUTS --- */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        @media(max-width: 768px) {
+            .grid-2, .grid-3 { grid-template-columns: 1fr; }
+            .glitch-text { font-size: 2rem; }
+        }
+
+        /* --- CARDS (PORTFOLIO) --- */
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #333;
+            padding: 1.5rem;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+            box-shadow: 0 0 15px rgba(0, 255, 65, 0.2);
+        }
+
+        .card h3 { color: var(--accent-color); font-size: 1.2rem; }
+
+        /* --- SKILLS --- */
+        .skill-list li {
+            list-style: none;
+            margin-bottom: 0.5rem;
+        }
+        .skill-list li::before {
+            content: "> ";
+            color: var(--accent-color);
+        }
+
+        /* --- NFT & AI (WEB3 STYLES) --- */
+        .web3-section h2 { border-left-color: var(--secondary-accent); }
+        .web3-highlight { color: var(--secondary-accent); }
+
+        /* --- FOOTER/CONTACT --- */
+        footer {
+            text-align: center;
+            padding: 4rem 0;
+            background: #000;
+        }
+        .social-links {
+            margin-top: 1rem;
+        }
+        .social-links a {
+            margin: 0 15px;
+            font-size: 1.2rem;
+            border: 1px solid var(--accent-color);
+            padding: 10px 20px;
+        }
+        .social-links a:hover {
+            background: var(--accent-color);
+            color: #000;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header id="hero" class="container">
+        <p style="color: #666;">// SYSTEM READY</p>
+        <h1 class="glitch-text">ANTHONY MEZERA</h1>
+        <h3 class="subtitle">Cybersecurity Student. Tech Explorer. Digital Creator.</h3>
+        
+        <div class="intro-blurb">
+            <p>"I don't just use technology; I dismantle it, analyze it, and sometimes rebuild it. From physical reconnaissance with the latest pentesting gadgets to exploring the decentralized future of NFTs, to making AI companions on the go or at home, my goal is to learn something new every day."</p>
+        </div>
+        <br>
+        <a href="#contact" style="border-bottom: 1px solid var(--accent-color);">[ INITIATE CONTACT ]</a>
+    </header>
+
+    <section id="about" class="container">
+        <h2>01_Background</h2>
+        <div class="grid-2">
+            <div>
+                <h3>The Mission</h3>
+                <p>I am a Computer Science and Cybersecurity student with a passion for understanding how systems work—and how they can be secured. My research focuses on Ethical Hacking, Physical Reconnaissance, and WiFi Pentesting.</p>
+            </div>
+            <div>
+                <h3>The Method</h3>
+                <p>I believe in hands-on learning. I review and field-test the latest tech to see how it applies to real-world scenarios. Whether it's auditing a network or creating digital art, I am constantly pushing the boundaries of what is possible.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="container">
+        <h2>02_Field_Ops_&_Gadgets</h2>
+        <p style="margin-bottom: 2rem;">I take industry-standard tools and put them to the test. Deep dives and "real world" application reviews.</p>
+        
+        <div class="grid-3">
+            <div class="card">
+                <h3>Flipper Zero</h3>
+                <p>Analyzing radio protocols, RFID/NFC cloning, and access control testing.</p>
+            </div>
+            <div class="card">
+                <h3>USB Rubber Ducky</h3>
+                <p>Keystroke injection attacks and scripting automation for rapid payload delivery.</p>
+            </div>
+            <div class="card">
+                <h3>ESP32 Marauder</h3>
+                <p>Portable network analysis and testing suite for WiFi and Bluetooth environments.</p>
+            </div>
+            <div class="card">
+                <h3>MK7 WiFi Pineapple</h3>
+                <p>Advanced wireless network auditing, rogue AP attacks, and man-in-the-middle research.</p>
+            </div>
+             <div class="card">
+                <h3>AI Security</h3>
+                <p>Testing the limits of machine learning models in adversarial security contexts.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2>03_Competencies</h2>
+        <div class="grid-3">
+            <div>
+                <h3><span style="color:var(--accent-color)">#</span> Core Ops</h3>
+                <ul class="skill-list">
+                    <li>Ethical Hacking</li>
+                    <li>Penetration Testing</li>
+                    <li>Network Security & Analysis</li>
+                    <li>Physical Security Auditing</li>
+                </ul>
+            </div>
+            <div>
+                <h3><span style="color:var(--accent-color)">#</span> Code & Hardware</h3>
+                <ul class="skill-list">
+                    <li>Python / C++</li>
+                    <li>Raspberry Pi Dev</li>
+                    <li>ESP32 Development</li>
+                    <li>SDR (Software Defined Radio)</li>
+                </ul>
+            </div>
+            <div>
+                <h3><span style="color:var(--secondary-accent)">#</span> Web3 & Crypto</h3>
+                <ul class="skill-list">
+                    <li>Cryptocurrency Fundamentals</li>
+                    <li>NFT Ecosystems</li>
+                    <li>Blockchain Architecture</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="future-tech" class="container web3-section">
+        <h2>04_Future_Tech</h2>
+        
+        <div class="grid-2">
+            <div>
+                <h3 class="web3-highlight">NFT Collection</h3>
+                <p>I dabble in digital art and the Web3 space. An NFT (Non-Fungible Token) is a unique digital item stored on a blockchain that serves as a digital record of ownership.</p>
+                <br>
+                <ul class="skill-list">
+                    <li><strong>Decentralized:</strong> Operating on public ledgers distributed across many nodes.</li>
+                    <li><strong>Utility:</strong> Beyond art—representing domains, tickets, and gaming assets.</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="web3-highlight">AI Companions</h3>
+                <p>We are moving toward a future where Artificial Intelligence meets Blockchain.</p>
+                <br>
+                <p><strong>The Concept:</strong> Imagine a personal AI that you actually own—authenticated via an NFT. This section explores my experiments into combining AI software with decentralized ownership to create unique, persistent digital entities.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Init_Handshake</h2>
+            <p>If you want to learn more about cybersecurity, see the latest gadget reviews, or discuss the future of crypto—join the community.</p>
+            
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter / X</a>
+                <a href="#">NFT Gallery</a>
+            </div>
+            <br><br>
+            <p style="font-size: 0.8rem; color: #555;">&copy; 2025 Anthony Mezera. All systems nominal.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
